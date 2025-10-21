@@ -8,10 +8,11 @@ body{
     justify-content: center;
      flex-wrap: wrap;
     gap: 50px;
-    font-family: cursive;
-    background-color: black;
+     background-color: black;
     padding-top: 50px;
     color: white;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+
 }
 #main{
       width: 300px;
@@ -66,8 +67,9 @@ color: #7b2cbf;
      outline: none;
     background-color: black;
         color: #7b2cbf;
-        font-family: cursive;
- font-size: 17px;
+  font-size: 17px;
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+
 
 
   }
